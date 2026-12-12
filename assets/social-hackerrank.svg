@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="110" viewBox="0 0 96 110" role="img" aria-label="HackerRank">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .lbl { font-size: 13px; font-weight: 700; fill: #E6EDF3; }
+    .sub { font-size: 10.5px; font-weight: 600; fill: #7D8590; }
+    .fade { opacity: 0; animation: in .5s ease-out forwards; animation-delay: 0.40s; }
+    @keyframes in { to { opacity: 1 } }
+  </style>
+  <defs>
+    <linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CE53CB"/><stop offset="1" stop-color="#BE5BDC"/></linearGradient>
+    <radialGradient id="h" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#C657D4" stop-opacity=".28"/><stop offset="1" stop-color="#C657D4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g class="fade">
+    <rect x="10.0" y="4" width="76" height="76" rx="18" fill="#12161D"/>
+    <rect x="10.0" y="4" width="76" height="76" rx="18" fill="url(#h)"/>
+    <rect x="10.5" y="4.5" width="75" height="75" rx="17.5" fill="none" stroke="url(#i)" stroke-opacity=".45"/>
+    <path transform="translate(28.8,22.8) scale(1.6)" d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z" fill="url(#i)"/>
+    <text x="48.0" y="102" text-anchor="middle" class="lbl">HackerRank</text>
+  </g>
+</svg>

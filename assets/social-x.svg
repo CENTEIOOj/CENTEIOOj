@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="110" viewBox="0 0 96 110" role="img" aria-label="X">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .lbl { font-size: 13px; font-weight: 700; fill: #E6EDF3; }
+    .sub { font-size: 10.5px; font-weight: 600; fill: #7D8590; }
+    .fade { opacity: 0; animation: in .5s ease-out forwards; animation-delay: 0.08s; }
+    @keyframes in { to { opacity: 1 } }
+  </style>
+  <defs>
+    <linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6F5D"/><stop offset="1" stop-color="#FF636D"/></linearGradient>
+    <radialGradient id="h" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#FF6965" stop-opacity=".28"/><stop offset="1" stop-color="#FF6965" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g class="fade">
+    <rect x="10.0" y="4" width="76" height="76" rx="18" fill="#12161D"/>
+    <rect x="10.0" y="4" width="76" height="76" rx="18" fill="url(#h)"/>
+    <rect x="10.5" y="4.5" width="75" height="75" rx="17.5" fill="none" stroke="url(#i)" stroke-opacity=".45"/>
+    <path transform="translate(28.8,22.8) scale(1.6)" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z" fill="url(#i)"/>
+    <text x="48.0" y="102" text-anchor="middle" class="lbl">X</text>
+  </g>
+</svg>
