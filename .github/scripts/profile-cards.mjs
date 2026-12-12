@@ -49,7 +49,7 @@ async function fetchStats() {
         }
         repositoriesContributedTo(first: 50, includeUserRepositories: false,
           contributionTypes: [COMMIT, PULL_REQUEST]) {
-          nodes { nameWithOwner languages(first: 10) { nodes { name } } }
+          nodes { nameWithOwner isPrivate isFork languages(first: 10) { nodes { name } } }
         }
       }
     }`,
@@ -119,7 +119,8 @@ async function fetchStats() {
     weekdays,
     contributions,
     lastYear,
-    repos: u.repositories.totalCount,
+    // Own public repos plus public repos I committed to or opened PRs in (for example my organisation's).
+    repos: u.repositories.totalCount + u.repositoriesContributedTo.nodes.filter((r) => !r.isPrivate && !r.isFork).length,
     stars: u.repositories.nodes.reduce((s, r) => s + r.stargazerCount, 0),
     followers: u.followers.totalCount,
     prs: u.pullRequests.totalCount,
