@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-label="4 of 10 achievements unlocked">
+  <style>text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .tiny { font-size: 9px; font-weight: 700; letter-spacing: .6px; }
+    .lbl { font-size: 11px; font-weight: 700; fill: #E6EDF3; }
+    .sub { font-size: 10px; font-weight: 600; fill: #7D8590; }
+    .fade { opacity: 0; animation: in .6s ease-out forwards; }
+    @keyframes in { to { opacity: 1 } }</style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FF3D9A"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+    <clipPath id="card"><rect width="850" height="250" rx="12"/></clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="849" height="249" rx="12" fill="url(#bg)" stroke="#30363D"/>
+  <rect width="850" height="3" fill="url(#edge)" clip-path="url(#card)"/>
+  <defs><linearGradient id="medal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#FF3D9A"/></linearGradient></defs>
+  <text x="28" y="34" class="tiny" fill="#7D8590">ACHIEVEMENTS</text>
+  <text x="822" y="34" class="tiny" text-anchor="end" fill="#FF8A3D">4 / 10 UNLOCKED</text>
+  <g class="fade" style="animation-delay:0.00s">
+      <polygon points="37.0,52.0 59.5,65.0 59.5,91.0 37.0,104.0 14.5,91.0 14.5,65.0" fill="url(#medal)" stroke="#FFB37A" stroke-width="1.5"/>
+      <g transform="translate(25,66)" color="#FFFFFF"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M0 12h7M17 12h7" stroke="currentColor" stroke-width="2.4"/></g>
+      <text x="71" y="74" class="lbl" fill="#E6EDF3" style="fill:#E6EDF3">First Commit</text>
+      <text x="71" y="90" class="sub" style="fill:#3FB950">✓ Unlocked</text>
+    </g><g class="fade" style="animation-delay:0.08s">
+      <polygon points="207.0,52.0 229.5,65.0 229.5,91.0 207.0,104.0 184.5,91.0 184.5,65.0" fill="url(#medal)" stroke="#FFB37A" stroke-width="1.5"/>
+      <g transform="translate(195,66)" color="#FFFFFF"><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="900" fill="currentColor">100</text></g>
+      <text x="241" y="74" class="lbl" fill="#E6EDF3" style="fill:#E6EDF3">Century</text>
+      <text x="241" y="90" class="sub" style="fill:#3FB950">✓ Unlocked</text>
+    </g><g class="fade" style="animation-delay:0.16s">
+      <polygon points="377.0,52.0 399.5,65.0 399.5,91.0 377.0,104.0 354.5,91.0 354.5,65.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(365,66)" color="#4B5260"><text x="12" y="17" text-anchor="middle" font-size="14" font-weight="900" fill="currentColor">1K</text></g>
+      <text x="411" y="74" class="lbl" fill="#8B929C" style="fill:#8B929C">Thousand Club</text>
+      <rect x="411" y="82" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="411" y="82" width="10.8" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="411" y="98" class="sub">168/1,000</text>
+    </g><g class="fade" style="animation-delay:0.24s">
+      <polygon points="547.0,52.0 569.5,65.0 569.5,91.0 547.0,104.0 524.5,91.0 524.5,65.0" fill="url(#medal)" stroke="#FFB37A" stroke-width="1.5"/>
+      <g transform="translate(535,66)" color="#FFFFFF"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 3l-4 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="581" y="74" class="lbl" fill="#E6EDF3" style="fill:#E6EDF3">Polyglot</text>
+      <text x="581" y="90" class="sub" style="fill:#3FB950">✓ Unlocked</text>
+    </g><g class="fade" style="animation-delay:0.32s">
+      <polygon points="717.0,52.0 739.5,65.0 739.5,91.0 717.0,104.0 694.5,91.0 694.5,65.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(705,66)" color="#4B5260"><path d="M12 1c1 4 6 6.5 6 12.5A6 6 0 0 1 6 13.5c0-2.5 1.2-4 2.5-5.2.2 1.8 1 3 2.3 3.6C10.3 8 10.8 4.4 12 1z" fill="currentColor"/></g>
+      <text x="751" y="74" class="lbl" fill="#8B929C" style="fill:#8B929C">On Fire</text>
+      <rect x="751" y="82" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="751" y="82" width="27.4" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="751" y="98" class="sub">3/7 days</text>
+    </g><g class="fade" style="animation-delay:0.40s">
+      <polygon points="37.0,144.0 59.5,157.0 59.5,183.0 37.0,196.0 14.5,183.0 14.5,157.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(25,158)" color="#4B5260"><rect x="2" y="13" width="9" height="9" rx="1.5" fill="currentColor"/><rect x="13" y="13" width="9" height="9" rx="1.5" fill="currentColor"/><rect x="7.5" y="2" width="9" height="9" rx="1.5" fill="currentColor"/></g>
+      <text x="71" y="166" class="lbl" fill="#8B929C" style="fill:#8B929C">Builder</text>
+      <rect x="71" y="174" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="71" y="174" width="44.8" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="71" y="190" class="sub">7/10 repos</text>
+    </g><g class="fade" style="animation-delay:0.48s">
+      <polygon points="207.0,144.0 229.5,157.0 229.5,183.0 207.0,196.0 184.5,183.0 184.5,157.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(195,158)" color="#4B5260"><path d="m12 1.5 3.2 6.6 7.3 1-5.3 5.1 1.3 7.2L12 18l-6.5 3.4 1.3-7.2L1.5 9.1l7.3-1z" fill="currentColor"/></g>
+      <text x="241" y="166" class="lbl" fill="#8B929C" style="fill:#8B929C">Rising Star</text>
+      <rect x="241" y="174" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="241" y="174" width="6.4" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="241" y="190" class="sub">1/10 stars</text>
+    </g><g class="fade" style="animation-delay:0.56s">
+      <polygon points="377.0,144.0 399.5,157.0 399.5,183.0 377.0,196.0 354.5,183.0 354.5,157.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(365,158)" color="#4B5260"><circle cx="6" cy="4.5" r="2.8" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="6" cy="19.5" r="2.8" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="18" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M6 7.3v9.4M6 7.5c0 4.5 4 4.5 9.2 4.5" fill="none" stroke="currentColor" stroke-width="2.2"/></g>
+      <text x="411" y="166" class="lbl" fill="#8B929C" style="fill:#8B929C">Team Player</text>
+      <rect x="411" y="174" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="411" y="174" width="0.0" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="411" y="190" class="sub">0/1 PR</text>
+    </g><g class="fade" style="animation-delay:0.64s">
+      <polygon points="547.0,144.0 569.5,157.0 569.5,183.0 547.0,196.0 524.5,183.0 524.5,157.0" fill="#1C2129" stroke="#30363D" stroke-width="1.5"/>
+      <g transform="translate(535,158)" color="#4B5260"><path d="M15.5 2A10 10 0 1 0 22 17.5 8 8 0 0 1 15.5 2z" fill="currentColor"/></g>
+      <text x="581" y="166" class="lbl" fill="#8B929C" style="fill:#8B929C">Night Owl</text>
+      <rect x="581" y="174" width="64" height="4" rx="2" fill="#2A2F3A"/><rect x="581" y="174" width="25.6" height="4" rx="2" fill="#FF8A3D"/>
+      <text x="581" y="190" class="sub">10/25% at night</text>
+    </g><g class="fade" style="animation-delay:0.72s">
+      <polygon points="717.0,144.0 739.5,157.0 739.5,183.0 717.0,196.0 694.5,183.0 694.5,157.0" fill="url(#medal)" stroke="#FFB37A" stroke-width="1.5"/>
+      <g transform="translate(705,158)" color="#FFFFFF"><path d="M12 1 3 4.5v6.8c0 5.6 3.8 10.2 9 11.7 5.2-1.5 9-6.1 9-11.7V4.5z" fill="currentColor"/><path d="m8 12 3 3 5-6" fill="none" stroke="#0D1117" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="751" y="166" class="lbl" fill="#E6EDF3" style="fill:#E6EDF3">Veteran</text>
+      <text x="751" y="182" class="sub" style="fill:#3FB950">✓ Unlocked</text>
+    </g>
+</svg>
