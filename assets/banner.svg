@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Guilherme Centeio — Computer Engineering student at ISEC and web/mobile developer">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF8A3D"/>
+      <stop offset=".5" stop-color="#FF3D9A"/>
+      <stop offset="1" stop-color="#9B6BFF"/>
+    </linearGradient>
+    <radialGradient id="blobA"><stop offset="0" stop-color="#FF8A3D" stop-opacity=".55"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobB"><stop offset="0" stop-color="#FF3D9A" stop-opacity=".45"/><stop offset="1" stop-color="#FF3D9A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blobC"><stop offset="0" stop-color="#7C3AED" stop-opacity=".55"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#FFFFFF" fill-opacity=".06"/></pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="l1"><rect x="0" y="0" width="0" height="320"><animate attributeName="width" values="0;0;360;360" keyTimes="0;.04;.14;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l2"><rect x="0" y="0" width="0" height="320"><animate attributeName="width" values="0;0;360;360" keyTimes="0;.24;.36;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="l3"><rect x="0" y="0" width="0" height="320"><animate attributeName="width" values="0;0;360;360" keyTimes="0;.48;.62;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .fade { opacity: 0; animation: in .9s ease-out forwards; }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .35s } .d3 { animation-delay: .6s } .d4 { animation-delay: .85s }
+    @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+    .drift1 { animation: drift 14s ease-in-out infinite alternate; }
+    .drift2 { animation: drift 18s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate(0,0) } to { transform: translate(40px,-20px) } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#0D1117"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <ellipse class="drift1" cx="120" cy="40" rx="340" ry="220" fill="url(#blobA)"/>
+    <ellipse class="drift2" cx="620" cy="330" rx="380" ry="200" fill="url(#blobB)"/>
+    <ellipse class="drift1" cx="1140" cy="60" rx="360" ry="240" fill="url(#blobC)"/>
+    <rect width="1200" height="4" fill="url(#brand)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="18" fill="none" stroke="#30363D"/>
+
+  <!-- Left: identity -->
+  <g class="sans">
+    <text x="64" y="92" class="mono fade d1" font-size="20" fill="#FF8A3D">Hi, I'm</text>
+    <text x="62" y="160" class="fade d2" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#brand)">Guilherme Centeio</text>
+    <text x="64" y="200" class="fade d3" font-size="22" font-weight="500" fill="#C9D1D9">Computer Engineering student · Web/Mobile developer</text>
+
+    <g class="fade d4" font-size="15" font-weight="600" fill="#E6EDF3">
+      <!-- chip: location -->
+      <rect x="64" y="228" width="196" height="38" rx="19" fill="#161B22" stroke="#30363D"/>
+      <path transform="translate(82,237)" d="M10 0C5.6 0 2 3.4 2 7.7 2 13.4 10 20 10 20s8-6.6 8-12.3C18 3.4 14.4 0 10 0zm0 10.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="#FF3D9A"/>
+      <text x="108" y="252">Coimbra, Portugal</text>
+      <!-- chip: ISEC -->
+      <rect x="272" y="228" width="112" height="38" rx="19" fill="#161B22" stroke="#30363D"/>
+      <path transform="translate(288,238)" d="M11 0 0 5.5 11 11l9-4.5V13h2V5.5L11 0zM4 9.2v4.3C4 15.4 7.1 17 11 17s7-1.6 7-3.5V9.2L11 12.7 4 9.2z" fill="#FF8A3D"/>
+      <text x="318" y="252">ISEC</text>
+      <!-- chip: org -->
+      <rect x="396" y="228" width="186" height="38" rx="19" fill="#161B22" stroke="#30363D"/>
+      <path transform="translate(412,238)" d="M2 18V3l8-3v6l8 3v9H2zm3-3h3v-2H5v2zm0-4h3V9H5v2zm0-4h3V5H5v2zm7 8h3v-2h-3v2zm0-4h3V9h-3v2z" fill="#9B6BFF"/>
+      <text x="440" y="252">GC-SYSTEMSPT</text>
+    </g>
+  </g>
+
+  <!-- Right: terminal -->
+  <g class="fade d3">
+    <rect x="770" y="52" width="370" height="216" rx="14" fill="#0B0F14" fill-opacity=".92" stroke="#30363D"/>
+    <path d="M770 66a14 14 0 0 1 14-14h342a14 14 0 0 1 14 14v18H770z" fill="#161B22"/>
+    <circle cx="792" cy="68" r="6" fill="#FF5F57"/><circle cx="812" cy="68" r="6" fill="#FEBC2E"/><circle cx="832" cy="68" r="6" fill="#28C840"/>
+    <text x="955" y="73" text-anchor="middle" class="mono" font-size="12" fill="#7D8590">~/guilherme</text>
+
+    <g class="mono" font-size="16" transform="translate(792,0)">
+      <g clip-path="url(#l1)">
+        <text y="118"><tspan fill="#FF3D9A">❯</tspan><tspan fill="#E6EDF3" dx="8">whoami</tspan></text>
+        <text y="142" fill="#7D8590">guilherme · student @ ISEC</text>
+      </g>
+      <g clip-path="url(#l2)">
+        <text y="176"><tspan fill="#FF3D9A">❯</tspan><tspan fill="#E6EDF3" dx="8">uptime</tspan></text>
+        <text y="200" fill="#FF8A3D">coding since 2021</text>
+      </g>
+      <g clip-path="url(#l3)">
+        <text y="234"><tspan fill="#FF3D9A">❯</tspan><tspan fill="#E6EDF3" dx="8">echo $GOAL</tspan><tspan fill="#9B6BFF" dx="10">launch my app studio</tspan></text>
+      </g>
+      <rect class="blink" x="0" y="246" width="9" height="16" fill="#E6EDF3" opacity=".8"/>
+    </g>
+  </g>
+</svg>
